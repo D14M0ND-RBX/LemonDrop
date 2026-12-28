@@ -8,7 +8,7 @@ A Windows macro app for Roblox. Each game has its own settings, stats and macro,
 2. Double-click `LemonDrop.bat`. The first time, it installs Python and anything else it needs.
 3. Pick your game on the **Games** tab, set it up on **Settings**, then press **Start**.
 
-`Build_EXE.bat` makes `LemonDrop.exe`. Keep it next to the `app` and `games` folders. The exe cannot update itself.
+`Build_EXE.bat` makes `LemonDrop.exe`. Keep it next to the `app` and `games` folders. It updates itself like the .bat does; you only need to build it once.
 
 ## Everything LemonDrop does
 
@@ -30,6 +30,8 @@ A Windows macro app for Roblox. Each game has its own settings, stats and macro,
 - **Rewards per win:** enter Coins, Season Pass EXP, Clan EXP, Clan Coins, Clan Strength and Level EXP for one win, and LemonDrop totals them. **Reset TTD stats** clears them.
 - **Loadout slots 1-7:** searchable unit list, as a note of what to equip. It does not equip units for you.
 
+- **Edit** a saved recording: change how long to wait or hold, delete a misclick, undo, then save. The version from before is kept as a `.json.bak` file.
+
 ### Jujutsu Zero (Hein-Sukuna raid)
 - **Runs the raid for you:** menus, teleport, portal, attacks, then round again.
 - **Loadout and attack keys:** cursed technique, weapon, slot and which keys to attack with.
@@ -48,6 +50,9 @@ Set up: snip the boss bar, then grab TP, RAID, Teleport, Difficulty, Create and 
 - FPS boost (low graphics) and a max FPS setting.
 - **Open full Glint** for the rest.
 
+## Deleting it
+**Settings -> Delete LemonDrop**, then confirm. It closes and removes its own files, settings, stats, recordings and logs. The ticked box also removes saved Roblox logins and Glint data. Anything else in the folder is left alone. Python and its libraries stay installed.
+
 ## Good to know
 - **Roblox closing by itself:** quit Roblox completely (tray icon too) before opening LemonDrop, and keep LemonDrop open while you play.
 - **Your data** is kept in `%APPDATA%\HeinSukuna`, including recordings, so updates do not delete it. Files you edit inside the LemonDrop folder are replaced by updates.
@@ -62,6 +67,16 @@ Set up: snip the boss bar, then grab TP, RAID, Teleport, Difficulty, Create and 
 # Update history
 
 Newest first. Records start at 2.1.11; earlier versions are not listed.
+
+## 4.5.0
+- **Recording editor:** pick a saved recording and press **Edit** to change the wait or hold time of any action, or delete it. Nothing changes until **Save changes**.
+- The delete box is no longer hidden behind a docked game.
+
+## 4.4.0
+- **LemonDrop.exe now updates itself.** Run `Build_EXE.bat` once more; after that, updates install from inside the exe.
+
+## 4.3.0
+- **Delete LemonDrop** button (Settings tab) with an ARE YOU SURE box: removes the app and its data for good.
 
 ## 4.2.0
 - Auto updater: update popup, **Check for updates** button and signed updates from the owner.
