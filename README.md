@@ -42,10 +42,17 @@ Pick the raid under **Settings -> Raid**. Each raid has its own wins, losses, ti
 - Grab RAID, TELEPORT, DIFFICULTY and CREATE, then press Start.
 - Tries Portal 1, 2, 3, 4, then 5 if no boss bar appears within 10 seconds.
 - When the boss bar appears it presses 3, R, then 2, 0.15 seconds apart, then your attack keys. This happens every raid.
-- While the boss is up it middle clicks, holds W and presses E, until the boss bar has been gone for 10 seconds.
+- While the boss is up it holds W and presses E, until the boss bar has been gone for 10 seconds.
 - A win is logged once the boss bar has been gone for 1.3 seconds.
 - **Attack rotation:** tick keys under **Settings -> Attack rotation**. They repeat from the boss bar appearing until the raid ends. R also toggles Infinity.
 - Uses its own `event_boss_bar.png` template for the **Xmas Boss Rush** bar. Hein-Sukuna keeps its existing `boss_bar.png` template.
+
+#### Calamity Cleaver (Nayoa Calamity)
+- Pick **Calamity Cleaver** under **Settings -> Raid**, then press Start.
+- Clicks Ready, runs your attack keys, counts a win on Raid Summary Successful and a loss on Failure, then clicks Retry.
+- **Auto rejoin:** if the Disconnected box shows, it clicks back through the menus into the raid.
+- Searches the whole Roblox window. **Image size %** 0 finds the size by itself; 71 suits a half-screen 3440x1440 window (press Undock first).
+- **Test** shows how well each raid picture matches what is on screen.
 
 #### Hein-Sukuna raid
 - **Runs the raid for you:** menus, teleport, portal, attacks, then round again.
@@ -82,6 +89,12 @@ Set up: snip the boss bar, then grab TP, RAID, Teleport, Difficulty and Create. 
 # Update history
 
 Newest first. Records start at 2.1.11; earlier versions are not listed.
+
+## 4.12.1
+- **Middle click:** Hein-Sukuna and EVENT now click it once before the first M press after Start, and never again until you stop and start.
+
+## 4.12.0
+- **Calamity Cleaver is now inside LemonDrop:** Jujutsu Zero -> Settings -> Raid.
 
 ## 4.11.8
 - **EVENT boss keys:** when the boss bar appears it presses 3, R, 2, then the attack keys.
